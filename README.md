@@ -25,6 +25,8 @@ Hiện thực khóa số điện tử mở khóa bằng mật khẩu trên **Qua
 | :--- | :---: | :---: | :--- |
 | `CLK` | Input | 1 bit | Xung nhịp hệ thống |
 | `RST` | Input | 1 bit | Reset toàn mạch về trạng thái ban đầu (Active High = `1`) |
+| `LOCK_BTN` | Input → Khối 6 | 1 bit | Nút bấm đóng khóa nhanh khi đang mở cửa (`1` = đóng ngay) |
+| `BLINK_CLK` | Input → Khối 7 | 1 bit | Xung nhấp nháy đèn đỏ và còi báo động khi sai đủ 5 lần |
 
 ### Giao tiếp giữa Khối 1–3 (Nhập & So sánh) ↔ Khối 6 (Điều khiển)
 | Tên tín hiệu | Từ → Đến | Độ rộng | Ý nghĩa |
@@ -50,7 +52,7 @@ Hiện thực khóa số điện tử mở khóa bằng mật khẩu trên **Qua
 | :--- | :---: | :---: | :--- |
 | `DOOR_UNLOCK` | Khối 6 → Khối 7 | 1 bit | `1` = mở khóa (LED xanh), `0` = đóng khóa (LED đỏ) |
 | `ALARM_ON` | Khối 6 → Khối 7 | 1 bit | `1` = bật báo động (khi sai đủ 5 lần) |
-| `STATE_OUT` | Khối 6 → Khối 7 | 2–3 bit | Mã trạng thái hiện tại để hiển thị LED / LED 7 đoạn |
+| `STATE_OUT[1..0]` | Khối 6 → Khối 7 | 2 bit | Mã trạng thái hiện tại (`00`: IDLE, `01`: WRONG, `10`: UNLOCKED, `11`: LOCKOUT) |
 
 ---
 
