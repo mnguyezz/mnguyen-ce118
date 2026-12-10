@@ -1,0 +1,57 @@
+# ==========================================
+# Intel / Altera Quartus Prime build artifacts
+# ==========================================
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+qdb/
+synth_dumps/
+dni/
+work/
+
+# Generated reports & temporary files
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.done
+*.qws
+*.qdf
+*.bak
+*.log
+*.jdi
+*.sld
+*.sof
+*.pof
+*.rbf
+*.ttf
+*.hexout
+*.vo
+*.vho
+*.sdo
+*.cmp
+*.inc
+*.ppf
+*.qip
+*.sip
+*.spd
+*.bsf.bak
+*.bdf.bak
+
+# ModelSim / QuestaSim temporary files
+transcript
+vsim.wlf
+*.wlf
+*.vstf
+modelsim.ini
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
