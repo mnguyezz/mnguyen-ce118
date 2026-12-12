@@ -76,17 +76,9 @@ Khối 1 gồm 3 file `.bdf` phân cấp: **`Reg_4bit.bdf`** $\rightarrow$ **`In
 
 Mạch lưu mật khẩu 16-bit BCD và tự động nạp mật khẩu gốc **`1234`** (`0001 0010 0011 0100`) khi nhấn `RST = 1`.
 
-* **Linh kiện:** 16 × `dffe`, 1 × `not`, `vcc`, Input (`CLK`, `RST`, `PASS_WE`, `IN[15..0]`), Output (`PASS[15..0]`).
+* **Linh kiện:** `vcc`, Output (`PASS[15..0]`) , `gnd`.
 * **Cách nối:**
-  1. Kéo dây ngắn gắn nhãn **`CLK`** và **`PASS_WE`** từ 2 chân input tương ứng; đưa `RST` qua cổng `not` để tạo nhãn **`RST_N`**.
-  2. Đặt 16 khối `dffe` theo thứ tự từ bit `15` xuống bit `0`. Gắn nhãn `CLK` vào chân `CLK` và nhãn `PASS_WE` vào chân `ENA` của cả 16 khối.
-  3. **Cài đặt giá trị gốc `1234` qua chân `PRN` và `CLRN`:**
-     * **5 bit có giá trị `1` (Bit `12`, `9`, `5`, `4`, `2`):** Nối `PRN` với nhãn **`RST_N`**, nối `CLRN` lên **`vcc`**.
-     * **11 bit có giá trị `0` (Các bit còn lại):** Nối `CLRN` với nhãn **`RST_N`**, nối `PRN` lên **`vcc`**.
-  4. Kéo bus đậm `IN[15..0]` bên trái và `PASS[15..0]` bên phải, tách dây mảnh nối đúng cặp `IN[15]`–`PASS[15]` xuống `IN[0]`–`PASS[0]`.
-  5. Lưu file, chạy `Ctrl + K` và xuất **`Block2_Pass_Storage.bsf`**.
-
-> *Lưu ý:* Nếu hệ thống không cần chức năng đổi mật khẩu, có thể thay thế Khối 2 bằng mạch cố định: nối 5 bit (`PASS[12], PASS[9], PASS[5], PASS[4], PASS[2]`) vào `vcc` và 11 bit còn lại vào `gnd`.
+Nối 5 bit (`PASS[12], PASS[9], PASS[5], PASS[4], PASS[2]`) vào `vcc` và 11 bit còn lại vào `gnd`.
 
 ---
 
