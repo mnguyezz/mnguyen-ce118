@@ -1,0 +1,4 @@
+QUARTUS_VERSION = "13.0"
+DATE = "18:00:00  December 11, 2026"
+
+PROJECT_REVISION = "khoi4_5_top"
