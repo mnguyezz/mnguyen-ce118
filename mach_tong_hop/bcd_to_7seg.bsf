@@ -1,0 +1,28 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 192 96)
+	(text "bcd_to_7seg" (rect 5 0 98 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 64 52 76)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "BCD[3..0]" (rect 0 0 64 14)(font "Arial" (font_size 8)))
+		(text "BCD[3..0]" (rect 21 27 85 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 3))
+	)
+	(port
+		(pt 176 32)
+		(output)
+		(text "SEG[6..0]" (rect 0 0 64 14)(font "Arial" (font_size 8)))
+		(text "SEG[6..0]" (rect 91 27 155 41)(font "Arial" (font_size 8)))
+		(line (pt 176 32)(pt 160 32)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 160 64))
+	)
+)

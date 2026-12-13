@@ -1,0 +1,56 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 240 144)
+	(text "khoi4_err_counter" (rect 5 0 146 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 96 52 108)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "CLK" (rect 0 0 28 14)(font "Arial" (font_size 8)))
+		(text "CLK" (rect 21 27 49 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "RST" (rect 0 0 28 14)(font "Arial" (font_size 8)))
+		(text "RST" (rect 21 43 49 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "ERR_INC" (rect 0 0 52 14)(font "Arial" (font_size 8)))
+		(text "ERR_INC" (rect 21 59 73 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "ERR_RST" (rect 0 0 52 14)(font "Arial" (font_size 8)))
+		(text "ERR_RST" (rect 21 75 73 89)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80))
+	)
+	(port
+		(pt 224 32)
+		(output)
+		(text "ERR_MAX" (rect 0 0 52 14)(font "Arial" (font_size 8)))
+		(text "ERR_MAX" (rect 151 27 203 41)(font "Arial" (font_size 8)))
+		(line (pt 224 32)(pt 208 32))
+	)
+	(port
+		(pt 224 48)
+		(output)
+		(text "ERR_CNT[2..0]" (rect 0 0 88 14)(font "Arial" (font_size 8)))
+		(text "ERR_CNT[2..0]" (rect 115 43 203 57)(font "Arial" (font_size 8)))
+		(line (pt 224 48)(pt 208 48)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 208 96))
+	)
+)

@@ -11,7 +11,7 @@ Hiện thực khóa số điện tử mở khóa bằng mật khẩu trên **Qua
 | `khoi_1_2_3_nhap_sosanh/` | Minh Tân | **Khối 1:** Nhập liệu & Lưu đệm (Keypad → BCD + Thanh ghi)<br>**Khối 2:** Lưu trữ mật khẩu<br>**Khối 3:** So sánh mật khẩu |
 | `khoi_4_5_dem_dinh_thoi/` | Hoàng Phong | **Khối 4:** Đếm số lần nhập sai (tối đa 5 lần)<br>**Khối 5:** Định thời / Đếm ngược (kèm Clock) |
 | `khoi_6_7_dieukhien_khoa/` | Minh Nguyện | **Khối 6:** Điều khiển trung tâm (FSM)<br>**Khối 7:** Khối Khóa & Hiển thị (Ngõ ra) |
-| `mach_tong_hop/` | Cả nhóm | Ghép các khối con (`.bsf` / module) thành mạch hoàn chỉnh (`top`) |
+| `mach_tong_hop/` | Cả nhóm | **Hoàn chỉnh 7 khối (`doan_ce118_full.qpf`):** bản mô phỏng (`khoa_so_dien_tu_top`) + bản nạp Kit DE2 (`de2_khoa_so_top` đã gán chân) |
 | `docs/` | Cả nhóm | Lưu file `.pdf` xuất từ `.bdf`, ảnh mô phỏng Waveform, sơ đồ FSM, báo cáo |
 
 ---

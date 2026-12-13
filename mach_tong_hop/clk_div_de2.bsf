@@ -1,0 +1,35 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 192 112)
+	(text "clk_div_de2" (rect 5 0 98 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 80 52 92)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "CLK_50" (rect 0 0 46 14)(font "Arial" (font_size 8)))
+		(text "CLK_50" (rect 21 27 67 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "RST" (rect 0 0 28 14)(font "Arial" (font_size 8)))
+		(text "RST" (rect 21 43 49 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 176 32)
+		(output)
+		(text "CLK_OUT" (rect 0 0 52 14)(font "Arial" (font_size 8)))
+		(text "CLK_OUT" (rect 103 27 155 41)(font "Arial" (font_size 8)))
+		(line (pt 176 32)(pt 160 32))
+	)
+	(drawing
+		(rectangle (rect 16 16 160 80))
+	)
+)
