@@ -790,6 +790,7 @@ the Block Editor! File corruption is VERY likely to occur.
 	(pt 1912 768)
 )
 (connector
+	(text "ERR_CNT[0]" (rect 1960 170 2036 182)(font "Arial" ))
 	(pt 1912 184)
 	(pt 2080 184)
 )
@@ -858,6 +859,7 @@ the Block Editor! File corruption is VERY likely to occur.
 	(pt 1928 800)
 )
 (connector
+	(text "ERR_CNT[1]" (rect 1960 362 2036 374)(font "Arial" ))
 	(pt 1928 376)
 	(pt 2080 376)
 )
@@ -926,6 +928,7 @@ the Block Editor! File corruption is VERY likely to occur.
 	(pt 1944 832)
 )
 (connector
+	(text "ERR_CNT[2]" (rect 1960 554 2036 566)(font "Arial" ))
 	(pt 1944 568)
 	(pt 2080 568)
 )

@@ -930,6 +930,7 @@ the Block Editor! File corruption is VERY likely to occur.
 	(pt 2200 1120)
 )
 (connector
+	(text "TIMER_VAL[0]" (rect 2260 170 2350 182)(font "Arial" ))
 	(pt 2200 184)
 	(pt 2400 184)
 )
@@ -1014,6 +1015,7 @@ the Block Editor! File corruption is VERY likely to occur.
 	(pt 2216 1152)
 )
 (connector
+	(text "TIMER_VAL[1]" (rect 2260 362 2350 374)(font "Arial" ))
 	(pt 2216 376)
 	(pt 2400 376)
 )
@@ -1086,6 +1088,7 @@ the Block Editor! File corruption is VERY likely to occur.
 	(pt 2232 1184)
 )
 (connector
+	(text "TIMER_VAL[2]" (rect 2260 554 2350 566)(font "Arial" ))
 	(pt 2232 568)
 	(pt 2400 568)
 )
@@ -1158,6 +1161,7 @@ the Block Editor! File corruption is VERY likely to occur.
 	(pt 2248 1216)
 )
 (connector
+	(text "TIMER_VAL[3]" (rect 2260 746 2350 758)(font "Arial" ))
 	(pt 2248 760)
 	(pt 2400 760)
 )
